@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flask starter</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.6; color: #0a0a0c; }
+    code { background: #f1f0f5; padding: 0.1rem 0.35rem; border-radius: 4px; }
+    a { color: #5b21c9; }
+    .small { font-size: 0.875rem; color: #555; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Your Flask app is running</h1>
+    <p>This page was rendered at <code>{{ rendered_at }}</code>. Edit <code>main.py</code> or <code>templates/index.html</code> and deploy again to change it.</p>
+    <ul>
+      <li><a href="/api/hello">/api/hello</a>: a JSON route</li>
+      <li><a href="/health">/health</a>: the health check Dmaap waits for</li>
+    </ul>
+    <p class="small">Hosted on <a href="https://dmaap.com">Dmaap</a>. Docs: <a href="https://app.dmaap.com/docs">app.dmaap.com/docs</a></p>
+  </main>
+</body>
+</html>
